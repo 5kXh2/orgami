@@ -123,5 +123,5 @@ subcommand, never in the dispatcher.
 
 Notes and reports are screened for credentials before they are written or pushed.
 If you find a way past that screening, or any other way orgami leaks one client's
-information into another's, do not open a public issue — email
-ad@antoinedv.com instead.
+information into another's, do not put the details in a public issue. Open one that
+only asks for a private contact.
